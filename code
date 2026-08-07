@@ -1,0 +1,188 @@
+## ⚙ Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/yourusername/AI-Resume-Builder.git
+```
+
+```bash
+cd AI-Resume-Builder
+```
+
+---
+
+### Install Frontend
+
+```bash
+cd client
+npm install
+```
+
+---
+
+### Install Backend
+
+```bash
+cd ../server
+npm install
+```
+
+---
+
+### Environment Variables
+
+Create a `.env` file inside the **server** folder.
+
+```env
+PORT=5000
+
+MONGO_URI=your_mongodb_connection
+
+OPENAI_API_KEY=your_openai_api_key
+
+JWT_SECRET=your_secret_key
+```
+
+---
+
+## ▶ Running the Project
+
+### Start Backend
+
+```bash
+cd server
+npm start
+```
+
+### Start Frontend
+
+```bash
+cd client
+npm run dev
+```
+
+---
+
+## AI Features
+
+### Generate Professional Summary
+
+The AI analyzes:
+
+- Skills
+- Education
+- Experience
+
+and generates an ATS-friendly professional summary.
+
+Example:
+
+> Motivated Full Stack Developer with experience in React, Node.js, MongoDB, and REST APIs. Passionate about developing scalable web applications and solving real-world problems.
+
+---
+
+### Improve Experience
+
+Input
+
+```
+Worked on website development.
+```
+
+Output
+
+```
+Developed and maintained responsive web applications using React and Node.js, improving user experience and optimizing application performance.
+```
+
+---
+
+## API Endpoints
+
+### Resume
+
+| Method | Endpoint | Description |
+|---------|----------|-------------|
+| GET | /api/resume | Get Resume |
+| POST | /api/resume | Create Resume |
+| PUT | /api/resume/:id | Update Resume |
+| DELETE | /api/resume/:id | Delete Resume |
+
+---
+
+### AI
+
+| Method | Endpoint | Description |
+|---------|----------|-------------|
+| POST | /api/ai/summary | Generate Summary |
+| POST | /api/ai/improve | Improve Description |
+
+---
+
+## Resume Sections
+
+- Personal Information
+- Professional Summary
+- Education
+- Work Experience
+- Skills
+- Projects
+- Certifications
+- Languages
+- Interests
+
+---
+
+## Future Enhancements
+
+- Multiple Resume Templates
+- Dark Mode
+- Cover Letter Generator
+- ATS Resume Score
+- LinkedIn Profile Import
+- Resume Version History
+- Shareable Resume Links
+- Drag-and-Drop Section Reordering
+- Grammar Checker
+- Multi-language Resume Support
+
+---
+
+## Screenshots
+
+Add screenshots here.
+
+```
+Home Page
+
+Resume Form
+
+Resume Preview
+
+PDF Download
+```
+
+---
+
+## Author
+
+**Your Name**
+
+GitHub: https://github.com/yourusername
+
+LinkedIn: https://linkedin.com/in/yourprofile
+
+---
+
+## License
+
+This project is licensed under the MIT License.
+
+---
+
+## Support
+
+If you found this project useful, consider giving it a ⭐ on GitHub.
+
+Happy Coding! 🚀
